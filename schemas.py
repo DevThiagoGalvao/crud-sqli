@@ -13,4 +13,9 @@ class ProdutoResponse(BaseModel):
     preco: float 
     criado_em: datetime
 
+class ProdutoUpdate(BaseModel):
+    nome: str | None = None
+    descricao: str | None = None
+    preco: float | None = None
+
 model_config = ConfigDict(from_attributes=True)
